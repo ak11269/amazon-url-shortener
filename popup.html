@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon 短縮URLコピー</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <img src="icons/icon48.png" alt="" class="logo" width="22" height="22">
+      <h1 class="title">Amazon 短縮URLコピー</h1>
+    </header>
+
+    <section id="result-section" class="card hidden">
+      <label for="short-url-input" class="label">短縮URL</label>
+      <input
+        id="short-url-input"
+        class="url-input"
+        type="text"
+        readonly
+        spellcheck="false"
+        aria-label="短縮されたAmazon URL"
+      >
+      <div id="length-info" class="meta"></div>
+      <button id="copy-button" class="copy-btn" type="button">
+        <span id="copy-btn-text">短縮URLをコピー</span>
+      </button>
+    </section>
+
+    <section id="empty-section" class="card empty hidden">
+      <p id="empty-message" class="empty-title">Amazonの商品ページを開いてください</p>
+      <p class="empty-desc">商品ページを表示すると、最短形式（/dp/ASIN）のURLをコピーできます。</p>
+    </section>
+
+    <footer class="footer">
+      ページ上で右クリックからもコピーできます
+    </footer>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

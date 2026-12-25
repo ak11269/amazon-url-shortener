@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon 短縮URLコピー",
+  "version": "1.0.0",
+  "description": "表示中のAmazon商品ページのURLを最短形式（/dp/ASIN）でコピーできる拡張機能です。ポップアップや右クリックメニューから手軽にコピーできます。",
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Amazon 短縮URLコピー",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
